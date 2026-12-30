@@ -55,10 +55,10 @@
   resolved "https://registry.yarnpkg.com/@exodus/bytes/-/bytes-1.16.0.tgz#954c9d9dd7eec15b966b2e8f2d883c04295b720c"
   integrity sha512-IcpW84uEn3N7ETtNZMlxKhfl6Pec8rUNGOTBtWbK1FKhJxIFAptZyVrvVRVBimAJxJCgc3PxepxkdWWG4DVzfA==
 
-"@fontsource/inconsolata@5.3.0":
-  version "5.3.0"
-  resolved "https://registry.yarnpkg.com/@fontsource/inconsolata/-/inconsolata-5.3.0.tgz#a36a015d598ba084c0dbe80c2dd631a83d9e06c3"
-  integrity sha512-12UZvQzR9rcgFv1Wb2vy9NvMqleh4fVZ9W5Ww/S3CamaRLeUfCkfXersbiqcyCkH82etGTTRyHd5cJYDJ2W27w==
+"@fontsource/inconsolata@6.0.1":
+  version "6.0.1"
+  resolved "https://registry.yarnpkg.com/@fontsource/inconsolata/-/inconsolata-6.0.1.tgz#851f166b59c70e434190df54476b170a39c1c4b2"
+  integrity sha512-qNX2a6zPOqmlyyIN2uz+NfG0ib8PGt+oEOv+YoIz17ZX2kN7DAlqdxC8h1I+BjUUKI5PGRR8jVq/uUQSCDPu4g==
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"
